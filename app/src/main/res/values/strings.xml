@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Movie Search App</string>
+    <string name="search_hint">Film adı yazın</string>
+    <string name="search_button">Ara</string>
+</resources>
